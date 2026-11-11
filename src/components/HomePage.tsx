@@ -3,6 +3,7 @@ import Link from "next/link";
 
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import Reveal from "@/components/Reveal";
+import PoweredByMaxDigital from "@/components/PoweredByMaxDigital";
 import SectionHeading from "@/components/SectionHeading";
 import SiteHeader from "@/components/SiteHeader";
 import { SUPABASE_IMAGES } from "@/lib/assets";
@@ -966,6 +967,8 @@ export default function HomePage({ lang }: { lang: Locale }) {
                 <LanguageSwitcher lang={lang} etiqueta={t.a11y.cambiarIdioma} />
               </div>
             </div>
+
+            <PoweredByMaxDigital className="mt-10" />
           </div>
         </footer>
       </main>
