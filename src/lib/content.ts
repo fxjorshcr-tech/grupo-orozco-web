@@ -37,7 +37,7 @@ export const AREAS_APOYO = [
 export type AreaId = (typeof AREAS_APOYO)[number]["id"];
 
 export type Parque = {
-  id: "skyline" | "ecoglide" | "poas";
+  id: "skyline" | "poas";
   nombre: string;
   logo: string;
   ubicacion: string;
@@ -56,13 +56,6 @@ export const PARQUES: readonly Parque[] = [
     url: "https://www.skylinecanopytour.com",
   },
   {
-    id: "ecoglide",
-    nombre: "Ecoglide Arenal Park",
-    logo: SUPABASE_IMAGES.ecoglide,
-    ubicacion: "La Fortuna, San Carlos",
-    url: "https://www.arenalecoglide.com",
-  },
-  {
     id: "poas",
     nombre: "Poás Adventure Park",
     logo: SUPABASE_IMAGES.poas,
@@ -77,7 +70,7 @@ export type IndicadorId = (typeof INDICADOR_IDS)[number];
 
 export const INDICADOR_VALORES: Record<IndicadorId, string> = {
   experiencia: "+20",
-  parques: "3",
+  parques: String(PARQUES.length),
   acct: "ACCT",
   mantenimiento: "24/7",
 };
@@ -98,7 +91,7 @@ export type MetricaId = (typeof OROSTUDIOS_METRICAS)[number]["id"];
 
 /**
  * Oficinas fotográficas de OrostudiosCR dentro de los parques.
- * Estas seis están abiertas y operando hoy.
+ * Estas cinco están abiertas y operando hoy.
  */
 export const OFICINAS_ACTIVAS = [
   {
@@ -106,12 +99,6 @@ export const OFICINAS_ACTIVAS = [
     nombre: "Arenal Mundo Aventura",
     ubicacion: "La Fortuna de San Carlos",
     foto: SUPABASE_IMAGES.oficinaAMA,
-  },
-  {
-    id: "ecoglide",
-    nombre: "Ecoglide Arenal Park",
-    ubicacion: "La Fortuna de San Carlos",
-    foto: SUPABASE_IMAGES.oficinaEcoglide,
   },
   {
     id: "skyline",
@@ -175,7 +162,6 @@ export type TipoPropiedadId = (typeof TIPO_PROPIEDAD_IDS)[number];
 
 export const ENLACES_PARQUES = [
   { nombre: "Skyline Canopy Tour", url: "https://www.skylinecanopytour.com" },
-  { nombre: "Ecoglide Arenal Park", url: "https://www.arenalecoglide.com" },
 ] as const;
 
 export const ENLACES_SERVICIOS = [

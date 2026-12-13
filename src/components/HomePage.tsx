@@ -335,9 +335,13 @@ export default function HomePage({ lang }: { lang: Locale }) {
               />
             </Reveal>
 
-            <div className="mt-16 grid gap-6 md:grid-cols-3">
+            <div className="mt-16 flex flex-wrap justify-center gap-6">
               {PARQUES.map((parque, i) => (
-                <Reveal key={parque.id} delay={80 * i}>
+                <Reveal
+                  key={parque.id}
+                  delay={80 * i}
+                  className="w-full md:w-[calc((100%-3rem)/3)]"
+                >
                   <Tarjeta className="group h-full overflow-hidden p-7">
                     <div className="relative">
                       <LogoPlaca src={parque.logo} alt={parque.nombre} className="h-44" />
@@ -569,9 +573,13 @@ export default function HomePage({ lang }: { lang: Locale }) {
                 </div>
               </Reveal>
 
-              <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="mt-14 flex flex-wrap justify-center gap-6">
                 {OFICINAS_ACTIVAS.map((oficina, i) => (
-                  <Reveal key={oficina.id} delay={70 * i} className="h-full">
+                  <Reveal
+                    key={oficina.id}
+                    delay={70 * i}
+                    className="w-full sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-3rem)/3)]"
+                  >
                     <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/8 bg-surface/80 backdrop-blur-sm transition-colors duration-300 hover:border-gold/40">
                       <div className="relative aspect-[4/3] overflow-hidden bg-ink">
                         <Image

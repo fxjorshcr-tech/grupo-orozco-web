@@ -40,15 +40,11 @@ export default function VendorsLogin() {
 
   const logos = [
     {
-      src: 'https://jrphapxnjpcepsecfsoe.supabase.co/storage/v1/object/sign/fotos/logo-skyline-adventure-park.webp?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9jNDJiMjQ5Yy00YjhhLTQ5ZDAtOTJmMC1iNjlkMmI2MjFhODUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJmb3Rvcy9sb2dvLXNreWxpbmUtYWR2ZW50dXJlLXBhcmsud2VicCIsImlhdCI6MTc2NDM0Mjg3MiwiZXhwIjoxNzk1ODc4ODcyfQ.2eK9_W_0COo2cm-GEs1v3p909BOe6E79HnmyN9SxxwY',
+      src: '/logos/logo-skyline-adventure-park.webp',
       alt: 'Skyline Adventure Park'
     },
     {
-      src: 'https://jrphapxnjpcepsecfsoe.supabase.co/storage/v1/object/sign/fotos/logo-ecoglide-arenal-park.webp?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9jNDJiMjQ5Yy00YjhhLTQ5ZDAtOTJmMC1iNjlkMmI2MjFhODUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJmb3Rvcy9sb2dvLWVjb2dsaWRlLWFyZW5hbC1wYXJrLndlYnAiLCJpYXQiOjE3NjQzNDI4NDIsImV4cCI6MTc5NTg3ODg0Mn0.4R02pjwGtogCQK0MVImGSKT0cWXPFZFY0ueu8r9tE54',
-      alt: 'Ecoglide Arenal Park'
-    },
-    {
-      src: 'https://jrphapxnjpcepsecfsoe.supabase.co/storage/v1/object/sign/fotos/logo-poas-adventure-park.webp?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9jNDJiMjQ5Yy00YjhhLTQ5ZDAtOTJmMC1iNjlkMmI2MjFhODUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJmb3Rvcy9sb2dvLXBvYXMtYWR2ZW50dXJlLXBhcmsud2VicCIsImlhdCI6MTc2NDM0Mjg2MCwiZXhwIjoxNzk1ODc4ODYwfQ.yjkRzxMM0wZJ_UxDITwHNsnHUx9VbA1rpfcFCjKWUgM',
+      src: '/logos/poas-adventure-park.webp',
       alt: 'Poás Adventure Park'
     }
   ];

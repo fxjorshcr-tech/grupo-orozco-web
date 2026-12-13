@@ -288,8 +288,6 @@ const es: Dictionary = {
       beneficios: ["Recuerdos de calidad", "Servicio confiable"],
       descripciones: {
         ama: "La naturaleza y la aventura se fusionan en cada toma. Revive tu recorrido por los cañones y cascadas con fotografías profesionales.",
-        ecoglide:
-          "Capturamos la emoción pura del canopy entre el verde intenso del Volcán Arenal.",
         skyline:
           "Altura, velocidad y paisajes impresionantes. Nuestro equipo captura cada salto y cada sonrisa.",
         blackstallion:
@@ -522,8 +520,6 @@ const en: Dictionary = {
       beneficios: ["Quality keepsakes", "Reliable service"],
       descripciones: {
         ama: "Nature and adventure come together in every shot. Relive your run through the canyons and waterfalls with professional photographs.",
-        ecoglide:
-          "We capture the pure thrill of the canopy against the deep green of the Arenal Volcano.",
         skyline:
           "Height, speed and stunning scenery. Our team captures every launch and every smile.",
         blackstallion:
