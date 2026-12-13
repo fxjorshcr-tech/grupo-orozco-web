@@ -30,7 +30,6 @@ export type PilarId = (typeof PILAR_IDS)[number];
 
 export const AREAS_APOYO = [
   { id: "fotografia", empresa: "OrostudiosCR" },
-  { id: "transporte", empresa: "Can't Wait Travel" },
   { id: "tecnologia", empresa: "MaxDigital & Ruby" },
   { id: "construccion", empresa: "Adventures Designer" },
 ] as const;
@@ -165,7 +164,6 @@ export const ENLACES_PARQUES = [
 ] as const;
 
 export const ENLACES_SERVICIOS = [
-  "Can't Wait Travel",
   "MaxDigital & Ruby",
   "Adventures Designer",
 ] as const;

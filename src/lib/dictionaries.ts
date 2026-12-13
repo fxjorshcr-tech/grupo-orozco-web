@@ -76,7 +76,6 @@ export type Dictionary = {
     eyebrow: string;
     titulo: string;
     descripcion: string;
-    transporte: { eyebrow: string; texto: string };
     tecnologia: { eyebrow: string; texto: string };
     construccion: { eyebrow: string; texto: string };
   };
@@ -136,7 +135,7 @@ const es: Dictionary = {
   meta: {
     title: "Grupo Oroz — Operación y administración de parques de aventura en Costa Rica",
     description:
-      "Grupo de capital costarricense dedicado a operar y administrar parques de aventura. Turismo, fotografía, transporte, tecnología, construcción y bienes raíces, todo bajo un mismo grupo.",
+      "Grupo de capital costarricense dedicado a operar y administrar parques de aventura. Turismo, fotografía, tecnología, construcción y bienes raíces, todo bajo un mismo grupo.",
     ogTitle: "Grupo Oroz — Parques de aventura en Costa Rica",
   },
   a11y: {
@@ -193,7 +192,7 @@ const es: Dictionary = {
     eyebrow: "Trabajo integral",
     titulo: ["Todo lo que un parque necesita, ", "bajo un mismo techo"],
     descripcion:
-      "Operamos parques de aventura, pero también nos encargamos de lo que gira alrededor de ellos: la fotografía, el transporte, las reservas y hasta la construcción de los parques nuevos. Al tenerlo todo dentro del grupo, no dependemos de nadie más.",
+      "Operamos parques de aventura, pero también nos encargamos de lo que gira alrededor de ellos: la fotografía, las reservas y hasta la construcción de los parques nuevos. Al tenerlo todo dentro del grupo, no dependemos de nadie más.",
     ejeEyebrow: "El centro de todo",
     ejeTitulo: "Los parques",
     ejeTexto:
@@ -202,10 +201,6 @@ const es: Dictionary = {
       fotografia: {
         area: "Fotografía y video",
         desc: "Fotografía y graba a los visitantes, y produce el contenido de cada parque.",
-      },
-      transporte: {
-        area: "Transporte",
-        desc: "Lleva a los turistas hasta la entrada de cada parque, desde cualquier punto del país.",
       },
       tecnologia: {
         area: "Tecnología",
@@ -253,12 +248,7 @@ const es: Dictionary = {
     eyebrow: "Ecosistema empresarial",
     titulo: "Más servicios",
     descripcion:
-      "Las empresas de transporte, tecnología y construcción que sostienen la operación del grupo.",
-    transporte: {
-      eyebrow: "Transporte",
-      texto:
-        "Transporte turístico para trasladar a los visitantes hacia cada parque y destino del país.",
-    },
+      "Las empresas de tecnología y construcción que sostienen la operación del grupo.",
     tecnologia: {
       eyebrow: "Tecnología",
       texto:
@@ -367,7 +357,7 @@ const en: Dictionary = {
   meta: {
     title: "Grupo Oroz — Adventure park operation and management in Costa Rica",
     description:
-      "A Costa Rican-owned group that operates and manages adventure parks. Tourism, photography, transport, technology, construction and real estate, all under one roof.",
+      "A Costa Rican-owned group that operates and manages adventure parks. Tourism, photography, technology, construction and real estate, all under one roof.",
     ogTitle: "Grupo Oroz — Adventure parks in Costa Rica",
   },
   a11y: {
@@ -424,7 +414,7 @@ const en: Dictionary = {
     eyebrow: "End-to-end work",
     titulo: ["Everything a park needs, ", "under one roof"],
     descripcion:
-      "We operate adventure parks, but we also handle everything around them: photography, transport, bookings and even building the new parks. Keeping it all inside the group means we don't depend on anyone else.",
+      "We operate adventure parks, but we also handle everything around them: photography, bookings and even building the new parks. Keeping it all inside the group means we don't depend on anyone else.",
     ejeEyebrow: "At the center of it all",
     ejeTitulo: "The parks",
     ejeTexto:
@@ -433,10 +423,6 @@ const en: Dictionary = {
       fotografia: {
         area: "Photography and video",
         desc: "Photographs and films visitors, and produces the content for each park.",
-      },
-      transporte: {
-        area: "Transport",
-        desc: "Takes travelers to the entrance of every park, from anywhere in the country.",
       },
       tecnologia: {
         area: "Technology",
@@ -485,12 +471,7 @@ const en: Dictionary = {
     eyebrow: "Business ecosystem",
     titulo: "More services",
     descripcion:
-      "The transport, technology and construction companies that keep the group's operation running.",
-    transporte: {
-      eyebrow: "Transport",
-      texto:
-        "Tourist transport to take visitors to every park and destination in the country.",
-    },
+      "The technology and construction companies that keep the group's operation running.",
     tecnologia: {
       eyebrow: "Technology",
       texto:
