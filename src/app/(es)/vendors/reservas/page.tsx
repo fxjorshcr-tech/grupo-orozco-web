@@ -432,7 +432,7 @@ export default function VendorReservas() {
           <div className="flex justify-center mb-4">
             <div className="relative h-16 w-40">
               <Image
-                src="https://jrphapxnjpcepsecfsoe.supabase.co/storage/v1/object/sign/fotos/logo-skyline-adventure-park.webp?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9jNDJiMjQ5Yy00YjhhLTQ5ZDAtOTJmMC1iNjlkMmI2MjFhODUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJmb3Rvcy9sb2dvLXNreWxpbmUtYWR2ZW50dXJlLXBhcmsud2VicCIsImlhdCI6MTc2NDM0Mjg3MiwiZXhwIjoxNzk1ODc4ODcyfQ.2eK9_W_0COo2cm-GEs1v3p909BOe6E79HnmyN9SxxwY"
+                src="/logos/logo-skyline-adventure-park.webp"
                 alt="Skyline Canopy Tour"
                 fill
                 className="object-contain"

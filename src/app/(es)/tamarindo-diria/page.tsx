@@ -400,7 +400,7 @@ export default function TamarindoDiriaBooking() {
           <div className="flex justify-center mb-4">
             <div className="relative h-16 w-40">
               <Image
-                src="/logos/skyline.png"
+                src="/logos/logo-skyline-adventure-park.webp"
                 alt="Skyline Canopy Tour"
                 fill
                 className="object-contain"
