@@ -267,7 +267,7 @@ export default function HomePage({ lang }: { lang: Locale }) {
             </Reveal>
 
             <div className="mt-16 grid items-stretch gap-6 lg:grid-cols-3">
-              <Reveal className="lg:row-span-2">
+              <Reveal>
                 <div className="flex h-full flex-col justify-center rounded-2xl border border-gold/25 bg-gradient-to-b from-gold-deep/25 to-transparent p-10">
                   <span className="eyebrow mb-4 text-gold">{t.integral.ejeEyebrow}</span>
                   <h3 className="font-display mb-5 text-4xl text-white">
@@ -279,23 +279,25 @@ export default function HomePage({ lang }: { lang: Locale }) {
                 </div>
               </Reveal>
 
-              {AREAS_APOYO.map((item, i) => (
-                <Reveal key={item.id} delay={60 * (i + 1)}>
-                  <Tarjeta className="h-full p-8">
-                    <div className="mb-3 flex items-baseline justify-between gap-4">
-                      <h3 className="text-lg font-semibold text-white">
-                        {t.integral.areas[item.id].area}
-                      </h3>
-                      <span className="whitespace-nowrap text-sm text-gold-light">
-                        {item.empresa}
-                      </span>
-                    </div>
-                    <p className="leading-relaxed text-white/55 text-pretty">
-                      {t.integral.areas[item.id].desc}
-                    </p>
-                  </Tarjeta>
-                </Reveal>
-              ))}
+              <div className="grid gap-6 lg:col-span-2">
+                {AREAS_APOYO.map((item, i) => (
+                  <Reveal key={item.id} delay={60 * (i + 1)}>
+                    <Tarjeta className="h-full p-8">
+                      <div className="mb-3 flex items-baseline justify-between gap-4">
+                        <h3 className="text-lg font-semibold text-white">
+                          {t.integral.areas[item.id].area}
+                        </h3>
+                        <span className="whitespace-nowrap text-sm text-gold-light">
+                          {item.empresa}
+                        </span>
+                      </div>
+                      <p className="leading-relaxed text-white/55 text-pretty">
+                        {t.integral.areas[item.id].desc}
+                      </p>
+                    </Tarjeta>
+                  </Reveal>
+                ))}
+              </div>
             </div>
 
             <Reveal>
@@ -444,27 +446,8 @@ export default function HomePage({ lang }: { lang: Locale }) {
               />
             </Reveal>
 
-            <div className="mt-16 grid gap-6 lg:grid-cols-3">
+            <div className="mx-auto mt-16 grid max-w-4xl gap-6 lg:grid-cols-2">
               <Reveal>
-                <Tarjeta className="flex h-full flex-col p-8">
-                  <span className="eyebrow text-gold">{t.servicios.transporte.eyebrow}</span>
-                  <h3 className="font-display mt-4 text-3xl text-white">
-                    Can&apos;t Wait Travel
-                  </h3>
-                  <p className="mt-4 mb-8 leading-relaxed text-white/55 text-pretty">
-                    {t.servicios.transporte.texto}
-                  </p>
-                  <div className="mt-auto">
-                    <LogoPlaca
-                      src={SUPABASE_IMAGES.cantWaitTravel}
-                      alt="Can't Wait Travel"
-                      className="h-32"
-                    />
-                  </div>
-                </Tarjeta>
-              </Reveal>
-
-              <Reveal delay={80}>
                 <Tarjeta className="flex h-full flex-col p-8">
                   <span className="eyebrow text-gold">{t.servicios.tecnologia.eyebrow}</span>
                   <h3 className="font-display mt-4 text-3xl text-white">MaxDigital &amp; Ruby</h3>
@@ -482,7 +465,7 @@ export default function HomePage({ lang }: { lang: Locale }) {
                 </Tarjeta>
               </Reveal>
 
-              <Reveal delay={160}>
+              <Reveal delay={80}>
                 <Tarjeta className="flex h-full flex-col p-8">
                   <span className="eyebrow text-gold">{t.servicios.construccion.eyebrow}</span>
                   <h3 className="font-display mt-4 text-3xl text-white">
