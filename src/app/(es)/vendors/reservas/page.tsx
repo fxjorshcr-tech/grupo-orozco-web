@@ -432,7 +432,7 @@ export default function VendorReservas() {
           <div className="flex justify-center mb-4">
             <div className="relative h-16 w-40">
               <Image
-                src="/logos/logo-skyline-adventure-park.webp"
+                src="/logos/skyline-canopy-tour-claro.webp"
                 alt="Skyline Canopy Tour"
                 fill
                 className="object-contain"

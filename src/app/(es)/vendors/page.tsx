@@ -40,7 +40,7 @@ export default function VendorsLogin() {
 
   const logos = [
     {
-      src: '/logos/logo-skyline-adventure-park.webp',
+      src: '/logos/skyline-canopy-tour-claro.webp',
       alt: 'Skyline Adventure Park'
     },
     {
